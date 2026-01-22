@@ -54,6 +54,6 @@ Las tareas solo se guardan en memoria. Una vez cerrada la app todo los datos des
 
 ## Información técnica
 
-- **Flutter version**: 3.9.2 o superior
+- **Flutter version**: 3.35.4
 - **Language**: Español
 - **Estado**: Usa `setState`
